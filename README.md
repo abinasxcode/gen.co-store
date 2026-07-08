@@ -2,7 +2,7 @@
 
 A small full-stack e-commerce demo: product catalog, product detail pages,
 a shopping cart, user registration/login, and order processing — built with
-a vanilla HTML/CSS/JS frontend and an Express.js backend.
+a vanilla HTML/CSS/JS frontend and an Express.js backend....
 
 ## Stack
 
